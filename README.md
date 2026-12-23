@@ -7,6 +7,8 @@ OSEA（开源太空生态）AOE 轨道数据窗口仓库：提供 AOE 轨道根�
 
 > 本仓库仅提供**窗口样例**，不是完整 AOE 数据库。完整检索、Token 申请与 API 服务请前往 [太空地图 SpaceMapper](https://spacemapper.cn)。
 
+> **Token 使用原则**：本仓库与官网均不提供公共 Token，也不提供 API 代理。任何需要调用 SpaceMapper API 获取数据的用户，请**自行在 SpaceMapper 注册并申请自己的 Token**。仓库 Actions 中配置的 `SPACEMAPPER_TOKEN` 仅供维护者定时更新 `data/latest.json` 窗口样例，不会向用户公开或共享。
+
 - 官网页面：<https://openspace-ea.com/opensource/data/aoe/>
 - 源站完整检索：<https://spacemapper.cn/zh-cn/satellite/orbital/search?lastUpdate=7&pageIndex=1&pageSize=20&channel=KY>
 - 源站 Token 文档：<https://spacemapper.cn/help/helpinfo/603/>
@@ -40,7 +42,7 @@ curl -fsSL https://raw.githubusercontent.com/Openspace-ea/AOE-Orbit-Data/main/da
 python scripts/validate.py data/latest.json
 ```
 
-从源站更新快照（需要 `SPACEMAPPER_TOKEN`，仅通过环境变量传入，禁止写入代码或提交到仓库）：
+从源站更新快照（使用**你自己在 SpaceMapper 申请的 Token**，通过环境变量 `SPACEMAPPER_TOKEN` 传入，禁止写入代码或提交到仓库）：
 
 ```bash
 export SPACEMAPPER_TOKEN="<your-token>"
@@ -74,7 +76,7 @@ python scripts/validate.py data/latest.json
 3. 运行 `scripts/validate.py` 校验；
 4. 仅在数据变化时提交 `chore(data): update AOE snapshot`。
 
-配置方式：在仓库 `Settings → Secrets and variables → Actions` 中添加 `SPACEMAPPER_TOKEN`。未配置该 Secret 时工作流会明确失败，不会写入空数据。
+配置方式：由仓库维护者在 `Settings → Secrets and variables → Actions` 中添加 `SPACEMAPPER_TOKEN`。该 Secret 仅用于更新本仓库窗口样例，不向用户分发，也不可用于替用户代取数据。未配置该 Secret 时工作流会明确失败，不会写入空数据。
 
 ## 数据版权与许可
 
@@ -95,6 +97,8 @@ python scripts/validate.py data/latest.json
 
 This is a **window sample only**, not the full AOE catalog. Full search, tokens and API services remain on [SpaceMapper](https://spacemapper.cn).
 
+> **Token policy**: Neither this repository nor the OSEA website provides a shared token or an API proxy. If you need to call the SpaceMapper API, register on SpaceMapper and apply for **your own token**. The `SPACEMAPPER_TOKEN` repository secret is used only by maintainers to refresh the window sample in `data/latest.json`; it is never shared with users.
+
 ### Quick start
 
 ```bash
@@ -104,7 +108,7 @@ curl -fsSL https://raw.githubusercontent.com/Openspace-ea/AOE-Orbit-Data/main/da
 # Validate locally
 python scripts/validate.py data/latest.json
 
-# Refresh from source (token via environment variable only)
+# Refresh from source (use your own token from SpaceMapper, via environment variable only)
 export SPACEMAPPER_TOKEN="<your-token>"
 python scripts/fetch_aoe.py --out data/latest.json
 python scripts/validate.py data/latest.json
@@ -112,7 +116,7 @@ python scripts/validate.py data/latest.json
 
 ### Automation
 
-A scheduled GitHub Actions workflow (every 3 days at 03:00 UTC, plus manual dispatch) fetches `channel=KY` data with the `SPACEMAPPER_TOKEN` repository secret, normalizes fields, validates the snapshot and commits `data/latest.json` when it changes.
+A scheduled GitHub Actions workflow (every 3 days at 03:00 UTC, plus manual dispatch) fetches `channel=KY` data with the `SPACEMAPPER_TOKEN` repository secret, normalizes fields, validates the snapshot and commits `data/latest.json` when it changes. This secret is maintainer-only for refreshing the sample snapshot; it is not a public token or API proxy for users.
 
 ### Licensing
 

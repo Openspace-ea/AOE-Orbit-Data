@@ -5,7 +5,7 @@ set -euo pipefail
 curl -fsSL https://raw.githubusercontent.com/Openspace-ea/AOE-Orbit-Data/main/data/latest.json | head -c 600
 echo
 
-# 2) Query the SpaceMapper AOE API (requires SPACEMAPPER_TOKEN, see docs/access.md)
+# 2) Query the SpaceMapper AOE API with YOUR OWN token from SpaceMapper (see docs/access.md)
 : "${SPACEMAPPER_TOKEN:?export SPACEMAPPER_TOKEN first}"
 curl -fsSL \
   -H "Authorization: Bearer ${SPACEMAPPER_TOKEN}" \

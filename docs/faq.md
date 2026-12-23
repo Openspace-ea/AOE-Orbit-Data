@@ -17,9 +17,11 @@ GitHub Actions 每 3 天 03:00 UTC 自动更新一次，也支持手动触发。
 
 这是生态窗口样例的既定范围，既满足展示与联调，也遵守源站数据授权边界。需要更多数据请走 SpaceMapper 官方 API。
 
-## 如何申请 Token？
+## 如何申请 Token？可以共用你们的 Token 吗？
 
-参见 SpaceMapper Token 文档：<https://spacemapper.cn/help/helpinfo/603/>。申请后请只放在本地环境变量或仓库 Secrets 中。
+不可以共用。每个用户都需要自行到 [太空地图 SpaceMapper](https://spacemapper.cn) 注册账号，并按照 Token 文档申请自己的 Token：<https://spacemapper.cn/help/helpinfo/603/>。
+
+本仓库和 OSEA 官网不提供公共 Token、共享 Token 或 API 代理；维护者配置在仓库 Actions 中的 `SPACEMAPPER_TOKEN` 仅用于定时更新窗口样例，不会向用户公开。申请到自己的 Token 后，请只放在本地环境变量（或你自己 Fork 仓库的 Secrets）中，不要写入代码或分享给他人。
 
 ## `launchDate` 为什么有时为空？
 
