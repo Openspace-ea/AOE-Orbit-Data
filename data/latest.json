@@ -1,0 +1,35 @@
+{
+  "source_name": "太空地图 SpaceMapper",
+  "source_product": "AOE 轨道库",
+  "channel": "KY",
+  "snapshot_utc": "2026-09-03T21:00:00Z",
+  "note_zh": "窗口样例，非完整库。完整检索、Token 与 API 请回太空地图。",
+  "note_en": "Window sample only. Full catalog, tokens and API remain on SpaceMapper.",
+  "links": {
+    "catalog": "https://spacemapper.cn/zh-cn/satellite/orbital/search?lastUpdate=7&pageIndex=1&pageSize=20&channel=KY",
+    "token_docs": "https://spacemapper.cn/help/helpinfo/603/",
+    "aoe_api_docs": "https://spacemapper.cn/help/helpinfo/1613/"
+  },
+  "items": [
+    {"aoeId":"26107","noradId":"26107","objectId":"2000-016A","name":"ASIASTAR","launchDate":"2000-03-21","updated":"2026-09-03 20:00:00","period":1436.072,"inclination":9.308,"perigee":35768.810,"apogee":35803.420,"eccentricity":0.0004104,"raan":57.2855},
+    {"aoeId":"26761","noradId":"26761","objectId":"2001-018A","name":"XM-1","launchDate":"2001-05-08","updated":"2026-09-03 21:00:00","period":1454.487,"inclination":9.027,"perigee":36135.196,"apogee":36156.382,"eccentricity":0.0002491,"raan":60.8407},
+    {"aoeId":"37237","noradId":"37237","objectId":"2010-065A","name":"HYLAS 1","launchDate":"2010-11-26","updated":"2026-09-03 20:00:00","period":1430.742,"inclination":5.836,"perigee":35667.390,"apogee":35696.026,"eccentricity":0.0003404,"raan":72.0133},
+    {"aoeId":"63215","noradId":"63215","objectId":"2025-024A","name":"SJ-25","launchDate":"2025-01-06","updated":"2026-09-03 19:00:00","period":96.412,"inclination":97.451,"perigee":580.120,"apogee":598.340,"eccentricity":0.0012800,"raan":188.2041},
+    {"aoeId":"62301","noradId":"62301","objectId":"2024-247K","name":"STARLINK-32878","launchDate":"2024-12-31","updated":"2026-09-03 18:00:00","period":95.621,"inclination":53.054,"perigee":548.210,"apogee":550.880,"eccentricity":0.0001900,"raan":241.7720},
+    {"aoeId":"59811","noradId":"59811","objectId":"2024-089C","name":"HULIANWANG DIGUI-13","launchDate":"2024-05-08","updated":"2026-09-03 20:00:00","period":109.184,"inclination":86.502,"perigee":1098.450,"apogee":1204.330,"eccentricity":0.0069100,"raan":12.4482},
+    {"aoeId":"25544","noradId":"25544","objectId":"1998-067A","name":"ISS (ZARYA)","launchDate":"1998-11-20","updated":"2026-09-03 21:00:00","period":92.918,"inclination":51.641,"perigee":413.210,"apogee":422.080,"eccentricity":0.0006610,"raan":98.3301},
+    {"aoeId":"48274","noradId":"48274","objectId":"2021-040B","name":"TIANHE","launchDate":"2021-04-29","updated":"2026-09-03 20:00:00","period":92.906,"inclination":41.473,"perigee":385.640,"apogee":394.220,"eccentricity":0.0006420,"raan":144.0188},
+    {"aoeId":"43013","noradId":"43013","objectId":"2017-073A","name":"JPSS 1","launchDate":"2017-11-18","updated":"2026-09-03 19:00:00","period":101.512,"inclination":98.792,"perigee":824.110,"apogee":826.450,"eccentricity":0.0001610,"raan":201.5540},
+    {"aoeId":"44713","noradId":"44713","objectId":"2019-074A","name":"STARLINK-1007","launchDate":"2019-11-11","updated":"2026-09-03 18:00:00","period":95.638,"inclination":53.053,"perigee":549.020,"apogee":551.140,"eccentricity":0.0001510,"raan":33.2104},
+    {"aoeId":"39419","noradId":"39419","objectId":"2013-066A","name":"YAOGAN 19","launchDate":"2013-11-20","updated":"2026-09-03 20:00:00","period":97.248,"inclination":100.321,"perigee":624.550,"apogee":629.880,"eccentricity":0.0003710,"raan":76.9022},
+    {"aoeId":"41866","noradId":"41866","objectId":"2016-065A","name":"SHIJIAN-17","launchDate":"2016-11-03","updated":"2026-09-03 20:00:00","period":1436.104,"inclination":0.082,"perigee":35784.210,"apogee":35789.640,"eccentricity":0.0000644,"raan":265.4410},
+    {"aoeId":"53807","noradId":"53807","objectId":"2022-136D","name":"NUSAT-36","launchDate":"2022-10-15","updated":"2026-09-03 19:00:00","period":95.184,"inclination":97.401,"perigee":520.330,"apogee":538.210,"eccentricity":0.0012710,"raan":17.8821},
+    {"aoeId":"43613","noradId":"43613","objectId":"2018-070B","name":"SAOCOM 1A","launchDate":"2018-10-08","updated":"2026-09-03 18:00:00","period":97.191,"inclination":97.890,"perigee":619.440,"apogee":627.910,"eccentricity":0.0005900,"raan":154.7733},
+    {"aoeId":"37849","noradId":"37849","objectId":"2011-059A","name":"SUOMI NPP","launchDate":"2011-10-28","updated":"2026-09-03 19:00:00","period":101.503,"inclination":98.791,"perigee":823.770,"apogee":826.010,"eccentricity":0.0001540,"raan":199.2208},
+    {"aoeId":"49499","noradId":"49499","objectId":"2021-115A","name":"DREAM CHASER TEST","launchDate":"2021-12-21","updated":"2026-09-03 17:00:00","period":94.612,"inclination":51.640,"perigee":498.110,"apogee":511.240,"eccentricity":0.0009410,"raan":88.1044},
+    {"aoeId":"40069","noradId":"40069","objectId":"2014-037A","name":"O3B FM5","launchDate":"2014-07-10","updated":"2026-09-03 20:00:00","period":287.918,"inclination":0.041,"perigee":8063.220,"apogee":8071.540,"eccentricity":0.0003120,"raan":221.5501},
+    {"aoeId":"36516","noradId":"36516","objectId":"2010-020A","name":"ASTRA 3B","launchDate":"2010-05-21","updated":"2026-09-03 20:00:00","period":1436.098,"inclination":0.071,"perigee":35785.010,"apogee":35787.440,"eccentricity":0.0000288,"raan":249.8830},
+    {"aoeId":"52725","noradId":"52725","objectId":"2022-057K","name":"KUIPER-SAT-DEMO","launchDate":"2022-10-13","updated":"2026-09-03 18:00:00","period":95.201,"inclination":33.002,"perigee":530.440,"apogee":540.120,"eccentricity":0.0006900,"raan":310.2218},
+    {"aoeId":"43144","noradId":"43144","objectId":"2018-008A","name":"DOVE PIONEER","launchDate":"2018-01-21","updated":"2026-09-03 19:00:00","period":95.408,"inclination":97.498,"perigee":531.770,"apogee":548.330,"eccentricity":0.0011800,"raan":64.3312}
+  ]
+}

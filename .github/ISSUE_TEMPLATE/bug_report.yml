@@ -1,0 +1,23 @@
+name: 工具/文档问题 / Tool or docs issue
+description: 报告脚本、Workflow、Schema 或文档问题
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 问题描述 / What happened
+      description: 请勿粘贴 Token、请求码或敏感信息
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      placeholder: |
+        1. run `python scripts/validate.py data/latest.json`
+        2. ...
+  - type: input
+    id: env
+    attributes:
+      label: 环境 / Environment
+      placeholder: "Python 3.11, Ubuntu 24.04"

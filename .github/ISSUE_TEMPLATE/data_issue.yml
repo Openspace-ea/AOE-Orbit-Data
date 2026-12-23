@@ -1,0 +1,31 @@
+name: 数据问题 / Data issue
+description: 报告快照中的字段、数值或记录问题
+labels: ["data"]
+body:
+  - type: input
+    id: norad
+    attributes:
+      label: NORAD ID
+      description: 涉及的编目编号
+      placeholder: "25544"
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: 字段 / Field
+      placeholder: "inclination"
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 问题描述 / What is wrong
+      description: 当前值、期望值，以及 SpaceMapper 源站对照链接或截图说明
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 源站链接 / Source link
+      placeholder: "https://spacemapper.cn/..."

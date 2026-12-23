@@ -1,0 +1,45 @@
+name: Update AOE sample snapshot
+
+on:
+  schedule:
+    - cron: "0 3 */3 * *" # every 3 days at 03:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-aoe-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch AOE window sample
+        env:
+          SPACEMAPPER_TOKEN: ${{ secrets.SPACEMAPPER_TOKEN }}
+        run: python scripts/fetch_aoe.py --out data/latest.json
+
+      - name: Validate snapshot
+        run: python scripts/validate.py data/latest.json
+
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- data/latest.json; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json
+          git commit -m "chore(data): update AOE snapshot"
+          git push
